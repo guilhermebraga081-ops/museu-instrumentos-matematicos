@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -8,19 +7,19 @@
 
     <title>{% block title %}Museu de Instrumentos Matemáticos{% endblock %}</title>
 
-    <!-- Bootstrap -->
+<!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
     rel="stylesheet"
     integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
     crossorigin="anonymous">
 
-    <!-- CSS -->
+<!-- CSS -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 
 <body>
 
-    <!-- CABEÇALHO -->
+<!-- CABEÇALHO -->
     <header class="cabecalho">
 
         <h1>Museu de Instrumentos Matemáticos</h1>
@@ -37,7 +36,7 @@
 
     </header>
 
-    <!-- CONTEÚDO DAS PÁGINAS -->
+<!-- CONTEÚDO DAS PÁGINAS -->
     <main>
 
         {% block content %}
@@ -45,7 +44,7 @@
 
     </main>
 
-    <!-- RODAPÉ -->
+<!-- RODAPÉ -->
     <footer class="rodape">
 
         <div class="sobre-museu">
@@ -78,4 +77,3 @@
 
 </body>
 </html>
-
