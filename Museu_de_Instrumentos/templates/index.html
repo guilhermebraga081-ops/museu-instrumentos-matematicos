@@ -1,10 +1,10 @@
-
 {% extends "base.html" %}
 
 {% block title %}Museu de Instrumentos Matemáticos{% endblock %}
 
 {% block content %}
 
+<!-- APRESENTAÇÃO -->
     <section class="apresentacao">
 
         <h2>Os Instrumentos</h2>
@@ -22,12 +22,16 @@
 
     </section>
 
+<!-- ACERVO DE INSTRUMENTOS -->
+
     <section class="acervo">
 
         <h2>Nosso acervo</h2>
 
         <div class="row row-cols-1 row-cols-md-1 row-cols-lg-2 g-4">
 
+<!-- CÍRCULOS DE PROPORÇÃO -->
+            
             <div class="col">
 
                 <a href="{{ url_for('circulo_proporcao') }}" class="text-decoration-none">
@@ -50,6 +54,8 @@
                 </a>
 
             </div>
+
+<!-- PROMPTUÁRIO -->
 
             <div class="col">
 
@@ -74,6 +80,8 @@
 
             </div>
 
+<!-- QUADRANTE DE FIGUEIREDO -->
+            
             <div class="col">
 
                 <a href="{{ url_for('quadrante_figueiredo') }}" class="text-decoration-none">
@@ -97,6 +105,8 @@
 
             </div>
 
+<!-- TABULEIRO DE XADREZ -->
+            
             <div class="col">
 
                 <a href="{{ url_for('tabuleiro_xadrez') }}" class="text-decoration-none">
