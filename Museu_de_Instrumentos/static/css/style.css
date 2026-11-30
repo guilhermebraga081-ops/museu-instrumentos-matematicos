@@ -219,7 +219,7 @@ body {
     }
 
     .cabecalho h1 {
-        font-size: 19px;
+        font-size: 25px;
         flex: 1;
         min-width: 0;
         max-width: none;
@@ -234,7 +234,7 @@ body {
     }
 
     .instituicoes img {
-        height: 35px;
+        height: 40px;
         max-width: 50px;
     }
 
