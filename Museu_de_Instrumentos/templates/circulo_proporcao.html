@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block title %}Quadrante de Figueiredo{% endblock %}
+
+{% block content %}
+
+        <section class="titulo-instrumento">
+
+            <h2>Círculo de Proporção</h2>
+
+        </section>
+
+        <section class="imagem-principal">
+
+            <img src="{{ url_for('static', filename='images/circulo_proporcao.jpg') }}"
+            alt="Círculo de Proporção">
+
+        </section>
+
+        <!-- CONTEÚDO DO INSTRUMENTO -->
+
+        <section class="conteudo-instrumento">
+
+            <h2>Sobre o Instrumento</h2>
+
+            <p>
+                Os círculos de proporção são instrumentos matemáticos desenvolvidos pelo 
+                estudioso inglês William Oughtred (1574–1660), cuja descrição foi publicada 
+                no tratado The Circles of Proportion and the Horizontal Instrument, traduzido 
+                para o inglês por William Forster e publicado em 1633. A obra apresenta o 
+                instrumento como um recurso destinado à resolução de problemas aritméticos, 
+                geométricos e astronômicos, envolvendo também conhecimentos de trigonometria 
+                (Alves; Pereira, 2018).
+            </p>
+
+            <p>
+                O instrumento é constituído por dois lados, sendo o primeiro formado por oito 
+                círculos graduados, distribuídos em escalas de senos, tangentes, números desiguais 
+                e números iguais, estes últimos relacionados aos logaritmos. Para seu manuseio, 
+                dispõe de dois indicadores móveis, semelhantes aos braços de um compasso, que 
+                permitem estabelecer relações entre os valores das diferentes escalas. Em sua região 
+                central, também apresenta um instrumento denominado Nocturnal, utilizado para 
+                determinar as horas durante a noite (Alves; Pereira, 2018; Alves; Pereira, 2019).
+            </p>
+
+            <p>
+                Por meio da combinação dessas graduações e dos indicadores, os círculos de proporção 
+                possibilitam realizar operações como multiplicações, divisões e cálculos envolvendo 
+                proporções simples e compostas, além de resolver problemas relacionados à geometria, 
+                à astronomia e à trigonometria. Desse modo, o instrumento reúne diferentes 
+                conhecimentos matemáticos em uma única estrutura, evidenciando a relação entre os 
+                estudos teóricos e as necessidades práticas do século XVII (Alves; Pereira, 2018).
+            </p>
+
+
+        </section>
+
+        <section class="referencias">
+
+            <h2>Referências</h2>
+
+            <p>
+                RIBEIRO, Pedro Henrique Sales; OLIVEIRA, Gisele Pereira. O uso do Promptuario 
+                de John Napier (1550–1617) para o Ensino de Multiplicação à luz da percepção de 
+                Licenciandos da UECE. Boletim Cearense de Educação e História da Matemática, v. 9, 
+                n. 26, p. 359–373, 2022. 
+            </p>
+
+            <p>
+                RIBEIRO, Pedro Henrique Sales; SILVA, Ednaldo Nunes da; OLIVEIRA, Adriana Nogueira 
+                de. A resolução de problemas do Campo Conceitual Multiplicativo via Promptuario de 
+                John Napier. Revista Cearense de Educação Matemática, v. 3, n. 7, p. 1–20, 2024.
+            </p>
+
+        </section>
+
+{% endblock %}

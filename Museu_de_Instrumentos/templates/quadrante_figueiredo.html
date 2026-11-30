@@ -1,0 +1,75 @@
+
+{% extends "base.html" %}
+
+{% block title %}Quadrante de Figueiredo{% endblock %}
+
+{% block content %}
+
+    <section class="titulo-instrumento">
+
+        <h2>Quadrante de Figueiredo</h2>
+
+    </section>
+
+    <section class="imagem-principal">
+
+        <img src="{{ url_for('static', filename='images/quadrante_figueiredo.jpg') }}"
+        alt="Quadrante de Figueiredo">
+
+    </section>
+
+    <section class="conteudo-instrumento">
+
+        <h2>Sobre o Instrumento</h2>
+
+        <p>
+            O Quadrante de Figueiredo é um instrumento matemático descrito por Manuel de
+            Figueiredo (1568–c. 1625) em seu tratado Chronographia, Reportorio dos Tempos...,
+            publicado em Lisboa, em 1603. A obra reúne conhecimentos de diferentes áreas, como
+            astronomia, cosmografia e navegação, apresentando, em sua sexta parte, a fabricação
+            e o modo de uso de três instrumentos: a balhestilha, o quadrante e os relógios. 
+            O quadrante, em particular, é apresentado como um recurso relacionado às práticas 
+            de medição presentes naquele período (Oliveira; Batista, 2025).
+        </p>
+
+        <p>
+            Sua estrutura tem como base um quarto de círculo, cujo arco é dividido em 90 partes 
+            iguais, formando uma escala angular de 0° a 90°. Em seu interior, encontra-se um 
+            quadrado, cujos lados recebem divisões em doze partes iguais. O instrumento também possui
+            duas pínulas, utilizadas para a visualização de astros, um fio de prumo, responsável
+            por auxiliar nas marcações das escalas, e duas escalas lineares denominadas Umbra Versa
+            e Umbra Recta (Oliveira; Batista, 2025).
+        </p>
+
+        <p>
+            A fabricação do quadrante envolve diferentes conhecimentos geométricos, empregados na
+            construção de seus elementos e na organização de suas escalas. Entre eles, destacam-se
+            a circunferência, as retas paralelas e perpendiculares, a bissetriz e a trissecção de 
+            ângulos, além do Teorema de Tales. Esses conhecimentos evidenciam as relações entre a 
+            geometria e a construção de instrumentos matemáticos no início do século XVII 
+            (Oliveira; Batista, 2024; Oliveira; Batista, 2025).
+        </p>
+
+    </section>
+
+    <section class="referencias">
+
+        <h2>Referências</h2>
+
+        <p>
+            OLIVEIRA, Antonia Bianca Braga de; BATISTA, Antonia Naiara de Sousa. A INCORPORAÇÃO 
+            DE CONHECIMENTOS GEOMÉTRICOS NA CONSTRUÇÃO DO QUADRANTE DE FIGUEIREDO (1603).. In: 
+            Semana Científica do Agreste Pernambucano. Anais...Garanhuns(PE) Universidade de 
+            Pernambuco - UPE, 2025. 
+        </p>
+
+        <p>
+            OLIVEIRA, Antonia Bianca Braga de; BATISTA, Antonia Naiara de Sousa. Alguns conhecimentos
+            matemáticos mobilizados na fabricação do quadrante de Figueiredo (1603). Revista 
+            Cearense de Educação Matemática, v. 3, n. 7, p. 1–19, 2024.
+        </p>
+
+
+    </section>
+
+{% endblock %}

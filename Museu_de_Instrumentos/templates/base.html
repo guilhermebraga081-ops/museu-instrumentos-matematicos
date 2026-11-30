@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Museu de Instrumentos Matemáticos{% endblock %}</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+    crossorigin="anonymous">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <h1>Museu de Instrumentos Matemáticos</h1>
+
+        <div class="instituicoes">
+
+            <img src="{{ url_for('static', filename='images/uece.png') }}"
+            alt="Logotipo da UECE">
+
+            <img src="{{ url_for('static', filename='images/gpehm.png') }}"
+            alt="Logotipo do GPEHM">
+
+        </div>
+
+    </header>
+
+    <!-- CONTEÚDO DAS PÁGINAS -->
+    <main>
+
+        {% block content %}
+        {% endblock %}
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="sobre-museu">
+
+            <h2>Sobre Nós</h2>
+
+            <p>
+                O Museu de Instrumentos Matemáticos é um espaço virtual
+                criado para a visualização de uma coletânea dos
+                instrumentos matemáticos históricos estudados no Grupo
+                de Pesquisa em Educação e História da Matemática (GPEHM).
+                O projeto faz parte de uma disciplina do curso de
+                Licenciatura em Matemática pela Universidade Estadual
+                do Ceará (UECE).
+            </p>
+
+        </div>
+
+        <div class="informacoes-contato">
+
+            <p>Email: gui.braga@aluno.uece.br</p>
+
+            <p>Telefone: (85) 99239-6858</p>
+
+            <p>Endereço: Av. Dr. Silas Munguba, 1700 - Campus do Itaperi</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+

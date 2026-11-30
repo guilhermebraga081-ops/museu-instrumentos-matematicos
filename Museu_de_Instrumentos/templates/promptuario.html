@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}Quadrante de Figueiredo{% endblock %}
+
+{% block content %}
+
+        <section class="titulo-instrumento">
+
+            <h2>Círculo de Proporção</h2>
+
+        </section>
+
+        <section class="imagem-principal">
+
+            <img src="{{ url_for('static', filename='images/promptuario.jpg') }}"
+            alt="Círculo de Proporção">
+
+        </section>
+
+        <section class="conteudo-instrumento">
+
+            <h2>Sobre o Instrumento</h2>
+            <p>
+                O Promptuario é um instrumento matemático desenvolvido pelo estudioso escocês
+                John Napier (1550–1617) e descrito em seu tratado Rabdologiae, publicado em 1617. 
+                A obra apresenta três instrumentos idealizados pelo autor: as Barras de Calcular, 
+                o Tabuleiro de Xadrez e o próprio Promptuario, este último direcionado à realização 
+                de multiplicações com números naturais (Ribeiro; Oliveira, 2022; Ribeiro; Silva; 
+                Oliveira, 2024).
+            </p>
+
+            <p>
+                O instrumento é constituído por uma caixa e dois conjuntos de varetas, dispostas 
+                vertical e horizontalmente. As varetas verticais apresentam os múltiplos dos 
+                algarismos de 0 a 9, enquanto as horizontais possuem perfurações em posições 
+                determinadas. A caixa auxilia na organização e disposição das varetas durante os 
+                cálculos, embora não seja indispensável para a realização das operações (Ribeiro; 
+                Silva; Oliveira, 2024).
+            </p>
+
+            <p>
+                Para realizar uma multiplicação, as varetas horizontais são sobrepostas às verticais, 
+                de modo que as perfurações permitam visualizar apenas determinados produtos parciais. 
+                Em seguida, os algarismos visíveis são somados conforme as diagonais do instrumento, 
+                que representam as diferentes ordens decimais. Dessa maneira, o Promptuario possibilita 
+                a realização de multiplicações e também permite observar aspectos do algoritmo 
+                multiplicativo, como o valor posicional dos algarismos (Ribeiro; Silva; Oliveira, 2024).
+            </p>
+
+
+        </section>
+
+        <section class="referencias">
+
+            <h2>Referências</h2>
+
+            <p>
+                RIBEIRO, Pedro Henrique Sales; OLIVEIRA, Gisele Pereira. O uso do Promptuario 
+                de John Napier (1550–1617) para o Ensino de Multiplicação à luz da percepção de 
+                Licenciandos da UECE. Boletim Cearense de Educação e História da Matemática, v. 9, 
+                n. 26, p. 359–373, 2022. 
+            </p>
+
+            <p>
+                RIBEIRO, Pedro Henrique Sales; SILVA, Ednaldo Nunes da; OLIVEIRA, Adriana Nogueira 
+                de. A resolução de problemas do Campo Conceitual Multiplicativo via Promptuario de 
+                John Napier. Revista Cearense de Educação Matemática, v. 3, n. 7, p. 1–20, 2024.
+            </p>
+
+        </section>
+
+{% endblock %}

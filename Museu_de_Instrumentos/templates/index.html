@@ -1,0 +1,127 @@
+
+{% extends "base.html" %}
+
+{% block title %}Museu de Instrumentos Matemáticos{% endblock %}
+
+{% block content %}
+
+    <section class="apresentacao">
+
+        <h2>Os Instrumentos</h2>
+
+        <p>
+            Desenvolvidos em um cenário de intensas transformações sociais, econômicas e 
+            epistemológicas nos séculos XVI e XVII, os instrumentos matemáticos emergiram da 
+            estreita colaboração entre eruditos universitários e artesãos — os chamados "praticantes 
+            de matemáticas". Impulsionados pelas grandes navegações, pelo mapeamento de novas terras, 
+            pela agrimensura, pela arquitetura e pelo comércio, esses artefatos materializavam a 
+            crescente aproximação entre a geometria teórica e as artes mecânicas, traduzindo 
+            problemas práticos do cotidiano em operações de medida e cálculo que consolidaram novos 
+            métodos quantitativos e experimentais de investigação da natureza (Saito, 2015).
+        </p>
+
+    </section>
+
+    <section class="acervo">
+
+        <h2>Nosso acervo</h2>
+
+        <div class="row row-cols-1 row-cols-md-1 row-cols-lg-2 g-4">
+
+            <div class="col">
+
+                <a href="{{ url_for('circulo_proporcao') }}" class="text-decoration-none">
+
+                    <article class="card instrumento h-100">
+
+                        <img src="{{ url_for('static', filename='images/circulo_proporcao.jpg') }}"
+                        class="card-img-top"
+                        alt="Imagem do Círculo de Proporção">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">Círculo de Proporção</h3>
+                            <p class="card-text">William Oughtred (1574-1660)</p>
+
+                        </div>
+
+                    </article>
+
+                </a>
+
+            </div>
+
+            <div class="col">
+
+                <a href="{{ url_for('promptuario') }}" class="text-decoration-none">
+
+                    <article class="card instrumento h-100">
+
+                        <img src="{{ url_for('static', filename='images/promptuario.jpg') }}"
+                        class="card-img-top"
+                        alt="Promptuario">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">Promptuario</h3>
+                            <p class="card-text">John Napier (1550-1617)</p>
+
+                        </div>
+
+                    </article>
+
+                </a>
+
+            </div>
+
+            <div class="col">
+
+                <a href="{{ url_for('quadrante_figueiredo') }}" class="text-decoration-none">
+
+                    <article class="card instrumento h-100">
+
+                        <img src="{{ url_for('static', filename='images/quadrante_figueiredo.jpg') }}"
+                        class="card-img-top"
+                        alt="Quadrante de Figueiredo">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">Quadrante de Figueiredo</h3>
+                            <p class="card-text">Manoel de Figueiredo (1568-1625)</p>
+
+                        </div>
+
+                    </article>
+
+                </a>
+
+            </div>
+
+            <div class="col">
+
+                <a href="{{ url_for('tabuleiro_xadrez') }}" class="text-decoration-none">
+
+                    <article class="card instrumento h-100">
+
+                        <img src="{{ url_for('static', filename='images/tabuleiro_xadrez.png') }}"
+                        class="card-img-top"
+                        alt="Tabuleiro de Xadrez">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">Tabuleiro de Xadrez</h3>
+                            <p class="card-text">John Napier (1550-1617)</p>
+
+                        </div>
+
+                    </article>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+{% endblock %}

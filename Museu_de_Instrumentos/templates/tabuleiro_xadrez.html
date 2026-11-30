@@ -1,0 +1,76 @@
+
+{% extends "base.html" %}
+
+{% block title %}Tabuleiro de Xadrez{% endblock %}
+
+{% block content %}
+
+    <section class="titulo-instrumento">
+
+        <h2>Tabuleiro de Xadrez</h2>
+
+    </section>
+
+    <section class="imagem-principal">
+
+        <img src="{{ url_for('static', filename='images/tabuleiro_xadrez.png') }}"
+        alt="Tabuleiro de Xadrez">
+
+    </section>
+
+    <section class="conteudo-instrumento">
+
+        <h2>Sobre o Instrumento</h2>
+
+        <p>
+            O Tabuleiro de Xadrez foi um instrumento matemático desenvolvido pelo estudioso escocês
+            John Napier (1550–1617), cuja descrição foi publicada em 1617, no tratado Rabdologiae.
+            Nessa obra, Napier apresenta três instrumentos destinados à realização de cálculos 
+            aritméticos: as Barras de Calcular, o Promptuario e o Tabuleiro de Xadrez. Esses 
+            dispositivos tinham como finalidade facilitar a execução de operações numéricas, 
+            oferecendo diferentes procedimentos para a realização de cálculos
+            (Almeida; Ribeiro; Silva Filho, 2024).
+        </p>
+
+        <p>
+            O instrumento possui uma estrutura quadrangular, dividida horizontal e verticalmente 
+            em pequenas casas de mesma dimensão. Cada posição recebe valores organizados segundo
+            um padrão de duplicação, iniciado pela unidade (1, 2, 4, 8, 16...). Esses valores 
+            também são representados por uma notação local, utilizando letras em ordem alfabética
+            (a, b, c...), que estabelecem correspondências com a representação numérica convencional. 
+            Essa organização constitui uma das características fundamentais do método empregado 
+            no instrumento (Almeida; Ribeiro; Silva Filho, 2024).
+        </p>
+        
+        <p>
+            Seu funcionamento baseia-se em um método denominado Aritmética de Localização, que 
+            utiliza peças movimentadas sobre o tabuleiro conforme regras específicas. Os 
+            deslocamentos ocorrem em duas direções principais: em linha reta, seguindo o movimento
+            da torre no jogo de xadrez, e pelas diagonais, como o bispo. A partir desses 
+            procedimentos, é possível realizar as quatro operações aritméticas fundamentais, 
+            adição, subtração, multiplicação e divisão —, além da extração de raízes quadradas 
+            (Almeida; Ribeiro; Silva Filho, 2024; Almeida; Pereira, 2024).
+        </p>
+
+    </section>
+
+    <section class="referencias">
+
+        <h2> Referências</h2>
+
+        <p>
+            ALMEIDA, Jeniffer Pires de; RIBEIRO, Pedro Henrique Sales; SILVA FILHO, Ezequiel de Paula
+            da. A multiplicação por meio do tabuleiro de xadrez de John Napier: uma experiência 
+            na educação básica. Boletim Cearense de Educação e História da Matemática, v. 11, n. 32,
+            p. 1–16, 2024.
+        </p>
+
+        <p>
+            ALMEIDA, Jeniffer Pires de; PEREIRA, Ana Carolina Costa. O Tabuleiro de Xadrez de John
+            Napier para um estudo da operação de divisão. REMATEC, Belém, v. 19, n. 47, e2024009, 
+            2024
+        </p>
+
+    </section>
+
+{% endblock %}
