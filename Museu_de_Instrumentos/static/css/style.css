@@ -10,18 +10,14 @@ body {
     font-family: Georgia, serif;
 }
 
-
-
 /* CABEÇALHO */
 
 .cabecalho {
     background-color: #344B43;
     color: #F0E9DC;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 20px 5%;
     border-bottom: 2px solid #39352F;
 }
@@ -36,11 +32,9 @@ body {
 
 .instituicoes {
     background-color: #F0E9DC;
-
     display: flex;
     align-items: center;
     gap: 20px;
-
     padding: 10px 18px;
     border-radius: 5px;
 }
@@ -55,18 +49,12 @@ body {
 
 .apresentacao {
     background-color: #F0E9DC;
-
     width: 100%;
     max-width: 1400px;
-
     margin: 0px auto;
-
     padding: 40px 6%;
-
     text-align: left;
-
     border-bottom: 2px solid #39352F;
-
 }
 
 .apresentacao h2 {
@@ -214,4 +202,72 @@ body {
     max-width: 1000px;
     border: 2px solid #39352F;
     border-radius: 4px;
+}
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 768px) {
+
+    /* CABEÇALHO */
+
+    .cabecalho {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 3%;
+    }
+
+    .cabecalho h1 {
+        font-size: 19px;
+        flex: 1;
+        min-width: 0;
+        max-width: none;
+        text-align: left;
+        line-height: 1.2;
+    }
+
+    .instituicoes {
+        flex-shrink: 0;
+        gap: 6px;
+        padding: 5px;
+    }
+
+    .instituicoes img {
+        height: 35px;
+        max-width: 50px;
+    }
+
+        /* RODAPÉ */
+    
+    .rodape {
+        padding: 25px 5%;
+    }
+
+    .rodape h2 {
+        font-size: 26px;
+        margin-bottom: 18px;
+    }
+
+    .sobre-museu {
+        width: 100%;
+        max-width: none;
+        margin-bottom: 25px;
+    }
+
+    .rodape p {
+        width: 100%;
+        flex: none;
+        font-size: 15px;
+        line-height: 1.6;
+        text-align: left;
+        overflow-wrap: break-word;
+    }
+
+    .informacoes-contato {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
 }
