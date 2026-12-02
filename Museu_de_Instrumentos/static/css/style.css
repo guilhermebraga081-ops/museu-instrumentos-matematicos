@@ -204,6 +204,38 @@ body {
     border-radius: 4px;
 }
 
+/* MATERIAL MANIPULATIVO */
+
+.manipulativo {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #D9CBB5;
+    border-left: 4px solid #344B43;
+}
+
+.manipulativo h3 {
+    color: #343A37;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.manipulativo p {
+    margin-bottom: 0;
+}
+
+.manipulativo a {
+    color: #344B43;
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.manipulativo a:hover {
+    color: #A8794F;
+}
+
 /* RESPONSIVIDADE PARA CELULARES */
 
 @media (max-width: 768px) {
